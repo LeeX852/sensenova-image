@@ -1,0 +1,43 @@
+{
+  "name": "sensenova-image",
+  "displayName": {
+    "en": "SenseNova Images",
+    "zh-CN": "SenseNova 图像"
+  },
+  "version": "0.2.0",
+  "description": {
+    "en": "Generate and edit images with SenseTime SenseNova in the asset canvas and model settings.",
+    "zh-CN": "在资产画布和模型设置中使用商汤日日新 SenseNova 生成或编辑图片。"
+  },
+  "about": {
+    "en": "Brings SenseNova image models to the asset canvas: U1.6 Lite and U1 Pro handle text-to-image and reference-image editing, and U1 Fast is built for infographics. The app keeps your key; the plugin only calls token.sensenova.cn. Results are saved into the project right away, before temporary links expire.",
+    "zh-CN": "把商汤日日新 SenseNova 的图片模型接入资产画布：U1.6 Lite、U1 Pro 支持文生图和参考图编辑，U1 Fast 专用于信息图。密钥由应用保管，插件只向 token.sensenova.cn 发送请求。返回图片会立即保存到项目，避免临时链接过期。"
+  },
+  "try": [
+    {
+      "en": "Use SenseNova to generate a 2K cyberpunk city illustration in the asset canvas.",
+      "zh-CN": "用 SenseNova 在资产画布生成一张 2K 的赛博朋克城市插画"
+    },
+    {
+      "en": "Use SenseNova U1.6 Lite to replace this picture's background with snowy mountains, keeping the subject the same.",
+      "zh-CN": "用 SenseNova U1.6 Lite 把这张图的背景换成雪山，主体保持不变"
+    }
+  ],
+  "homepage": "https://platform.sensenova.cn/docs",
+  "icon": "assets/icon.svg",
+  "categories": ["gateway"],
+  "secrets": {
+    "apiKey": {
+      "title": {
+        "en": "SenseNova API key",
+        "zh-CN": "SenseNova API 密钥"
+      },
+      "about": {
+        "en": "Create one in the platform.sensenova.cn console for image generation and editing.",
+        "zh-CN": "在 platform.sensenova.cn 控制台创建，用于图像生成和编辑。"
+      },
+      "hosts": ["token.sensenova.cn"]
+    }
+  },
+  "entries": "./entries.mjs"
+}
